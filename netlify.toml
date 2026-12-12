@@ -1,6 +1,7 @@
 [build]
   functions = "netlify/functions"
   publish = "dist"
+  NODE_OPTIONS = "--max-old-space-size=4096"
 
 [functions]
   node_bundler = "esbuild"
