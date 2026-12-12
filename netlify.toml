@@ -1,6 +1,8 @@
 [build]
   functions = "netlify/functions"
   publish = "dist"
+
+[build.environment]
   NODE_OPTIONS = "--max-old-space-size=4096"
 
 [functions]
